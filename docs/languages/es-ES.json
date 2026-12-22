@@ -23,7 +23,8 @@
       "choose": "🧭 Ver primero cómo elegir",
       "codex": "💻 Sitio Codex de acceso nacional",
       "api": "🔌 Agregador de API",
-      "trymodel": "🪄 Abrir Trymodel"
+      "trymodel": "🪄 Abrir Trymodel",
+      "blog": "📚 38 páginas de preguntas"
     },
     "update": "Actualización del 22 de diciembre de 2026 (Asia/Shanghai): GPT-6.3 Astra ya está disponible con el ID gpt-6.3-astra en ChatGPT, Codex y la API. Añade comprensión nativa de audio y vídeo y el modo persistente (Persistent Mode), y triplica el límite de uso de las cuentas Plus / Pro. En los canales nacionales de Codex / API, usa el ID de la consola del día y no te quedes solo con el antiguo gpt-6.2-astra."
   },

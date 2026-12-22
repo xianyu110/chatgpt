@@ -23,7 +23,8 @@
       "choose": "🧭 まず選び方を見る",
       "codex": "💻 国内向け Codex サイト",
       "api": "🔌 API アグリゲーター",
-      "trymodel": "🪄 Trymodel を開く"
+      "trymodel": "🪄 Trymodel を開く",
+      "blog": "📚 38 の質問ページ"
     },
     "update": "2026年12月22日（Asia/Shanghai）更新：GPT-6.3 Astra が利用可能になりました。モデル ID は gpt-6.3-astra で、公式では ChatGPT、Codex、API で提供されます。ネイティブ音声・動画理解と継続モード（Persistent Mode）を追加し、Plus / Pro 等の利用枠は 6.2 の 3 倍に増えました。国内の Codex / API では、古い gpt-6.2-astra だけを書かず、コンソール当日の一覧にある ID を使ってください。"
   },

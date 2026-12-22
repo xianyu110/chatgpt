@@ -23,7 +23,8 @@
       "choose": "🧭 先看怎么选",
       "codex": "💻 Codex 国内站",
       "api": "🔌 API 聚合",
-      "trymodel": "🪄 打开 Trymodel"
+      "trymodel": "🪄 打开 Trymodel",
+      "blog": "📚 38 个问题页"
     },
     "update": "2026 年 12 月 22 日更新：GPT-6.3 Astra 已可使用，模型 ID 为 gpt-6.3-astra。官方在 ChatGPT、Codex 和 API 中提供，新增原生音视频理解与持续模式（Persistent Mode），Plus / Pro 等账户额度提升至 6.2 的 3 倍。国内 Codex / API 请按控制台当天列表填写该 ID，不要只写旧的 gpt-6.2-astra。"
   },

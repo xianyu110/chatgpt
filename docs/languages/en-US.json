@@ -23,7 +23,8 @@
       "choose": "🧭 See how to choose first",
       "codex": "💻 Domestic Codex site",
       "api": "🔌 API aggregator",
-      "trymodel": "🪄 Open Trymodel"
+      "trymodel": "🪄 Open Trymodel",
+      "blog": "📚 38 Q&A pages"
     },
     "update": "Updated 22 December 2026 (Asia/Shanghai): GPT-6.3 Astra is now available as gpt-6.3-astra in ChatGPT, Codex, and the API. It adds native audio/video understanding and Persistent Mode, with 3x usage limits for Plus / Pro accounts. For domestic Codex / API channels, use the ID shown in today’s console rather than the older gpt-6.2-astra."
   },
