@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "GPT access channels in China · Web nodes / Official top-up / Codex / API / Trymodel",
-    "description": "A guide to using GPT from China: web mirror nodes, official ChatGPT Plus / GPT Pro top-up, a domestic Codex site, an API aggregator, and Trymodel multi-model web chat. Updated 18 Nov 2026: GPT-6.2 Astra is available."
+    "description": "A guide to using GPT from China: web mirror nodes, official ChatGPT Plus / GPT Pro top-up, a domestic Codex site, an API aggregator, and Trymodel multi-model web chat. Updated 22 Dec 2026: GPT-6.3 Astra is available."
   },
   "nav": {
     "logo": "GPT channel roundup",
-    "meta": "Updated 2026-11-18"
+    "meta": "Updated 2026-12-22"
   },
   "hero": {
     "badge": "✨ Pick an entry by scenario",
@@ -25,7 +25,7 @@
       "api": "🔌 API aggregator",
       "trymodel": "🪄 Open Trymodel"
     },
-    "update": "Updated 18 November 2026 (Asia/Shanghai): GPT-6.2 Astra is now available. Officially it is in ChatGPT Work, Codex, and the API as gpt-6.2-astra; it is not in regular Chat. For domestic Codex / API channels, use the ID shown in today’s console rather than the older gpt-6-astra."
+    "update": "Updated 22 December 2026 (Asia/Shanghai): GPT-6.3 Astra is now available as gpt-6.3-astra in ChatGPT, Codex, and the API. It adds native audio/video understanding and Persistent Mode, with 3x usage limits for Plus / Pro accounts. For domestic Codex / API channels, use the ID shown in today’s console rather than the older gpt-6.2-astra."
   },
   "fable": {
     "badge": "Daily pick",
@@ -104,7 +104,7 @@
       "badge": "Channel 4",
       "title": "Domestic Codex site (momoAPICodex)",
       "pain": "For people who want to write code or run agents with Codex Desktop / CLI, or also generate images with GPTimage2. This is not an official OpenAI subscription, but a third-party relay that can be reached from mainland China.",
-      "method": "Register at momoai.asia, start a usage-based or monthly plan, create an API key in the matching group, then point the official client at the relay address with CC Switch. Updated 18 November 2026: GPT-6.2 Astra is now available; the model ID is gpt-6.2-astra. For everyday tasks you can also choose gpt-6.2-sol from the live console list. Plan prices and daily quotas change—follow the live console rules.",
+      "method": "Register at momoai.asia, start a usage-based or monthly plan, create an API key in the matching group, then point the official client at the relay address with CC Switch. Updated 22 December 2026: GPT-6.3 Astra is now available; the model ID is gpt-6.3-astra. For everyday tasks you can also choose other models from the live console list. Plan prices and daily quotas change—follow the live console rules.",
       "steps": [
         "Set the Base URL to the relay root, for example https://momoai.asia, not https://api.openai.com.",
         "The key must come from a group that supports Codex (often a monthly Codex group). The wrong group leads to “model not supported” or no quota.",
@@ -193,8 +193,8 @@
     }
   },
   "map": {
-    "title": "🗺️ Channel map (rechecked 2026-11-18)",
-    "intro": "Rechecked with public HTTP requests on 18 Nov 2026: the following 7 addresses still returned 200 and can be opened. The classic and newer lobbies are front-end single-page apps; the HTML shell titles only show ChatGPT / gpt. Use the screenshots in this article for the actual UI.",
+    "title": "🗺️ Channel map (rechecked 2026-12-22)",
+    "intro": "Rechecked with public HTTP requests on 22 Dec 2026: the following 7 addresses still returned 200 and can be opened. The classic and newer lobbies are front-end single-page apps; the HTML shell titles only show ChatGPT / gpt. Use the screenshots in this article for the actual UI.",
     "col": {
       "role": "Role",
       "addr": "Verified address",
@@ -202,7 +202,7 @@
     },
     "old": {
       "role": "Legacy web nodes",
-      "result": "200. maynorai.top redirects to this page"
+      "result": "200. Legacy domain maynorai.top timed out on recheck; use the main address directly"
     },
     "new": {
       "role": "New node lobby",
@@ -257,7 +257,7 @@
       "note": "Backup domain for Codex / momoai"
     },
     "maynor": {
-      "result": "200, redirects to the legacy lobby",
+      "result": "Timed out (502); use old.trygpt.asia/list/ instead",
       "note": "Former domain of the legacy node lobby"
     },
     "image": {
@@ -300,7 +300,7 @@
     "trymodel": "🪄 Open Trymodel"
   },
   "footer": {
-    "copyright": "© 2026 GPT access channels in China. A third-party directory, not an official OpenAI product. Updated 18 November 2026 (Asia/Shanghai). GPT-6.2 Astra is now available.",
+    "copyright": "© 2026 GPT access channels in China. A third-party directory, not an official OpenAI product. Updated 22 December 2026 (Asia/Shanghai). GPT-6.3 Astra is now available.",
     "github": "GitHub",
     "choose": "How to choose",
     "compare": "Comparison"
@@ -319,6 +319,6 @@
   },
   "banner": {
     "tag": "New",
-    "text": "GPT-6.2 Astra is now available. Model ID: gpt-6.2-astra. Officially in ChatGPT Work, Codex, and the API; not in regular Chat."
+    "text": "GPT-6.3 Astra is now available. Model ID: gpt-6.3-astra. Officially in ChatGPT, Codex, and the API, with native audio/video understanding and Persistent Mode."
   }
 }

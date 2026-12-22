@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Canales para usar GPT en China · Nodos web / Recarga oficial / Codex / API / Trymodel",
-    "description": "Guía de canales para usar GPT desde China: nodos web espejo, recarga oficial de ChatGPT Plus / GPT Pro, un sitio Codex nacional, un agregador de API y el chat web multimodelo Trymodel. Actualizado el 18 nov 2026: GPT-6.2 Astra ya está disponible."
+    "description": "Guía de canales para usar GPT desde China: nodos web espejo, recarga oficial de ChatGPT Plus / GPT Pro, un sitio Codex nacional, un agregador de API y el chat web multimodelo Trymodel. Actualizado el 22 nov 2026: GPT-6.3 Astra ya está disponible."
   },
   "nav": {
     "logo": "Canales de GPT",
-    "meta": "Actualizado el 2026-11-18"
+    "meta": "Actualizado el 2026-12-22"
   },
   "hero": {
     "badge": "✨ Elige la entrada según el uso",
@@ -25,7 +25,7 @@
       "api": "🔌 Agregador de API",
       "trymodel": "🪄 Abrir Trymodel"
     },
-    "update": "Actualización del 18 de noviembre de 2026 (Asia/Shanghai): GPT-6.2 Astra ya está disponible. En la oferta oficial está en ChatGPT Work, Codex y la API, con el ID gpt-6.2-astra; todavía no está en el Chat habitual. En los canales nacionales de Codex / API, usa el ID de la consola del día y no te quedes solo con el antiguo gpt-6-astra."
+    "update": "Actualización del 22 de diciembre de 2026 (Asia/Shanghai): GPT-6.3 Astra ya está disponible con el ID gpt-6.3-astra en ChatGPT, Codex y la API. Añade comprensión nativa de audio y vídeo y el modo persistente (Persistent Mode), y triplica el límite de uso de las cuentas Plus / Pro. En los canales nacionales de Codex / API, usa el ID de la consola del día y no te quedes solo con el antiguo gpt-6.2-astra."
   },
   "fable": {
     "badge": "Recomendación diaria",
@@ -104,7 +104,7 @@
       "badge": "Canal 4",
       "title": "Sitio Codex de acceso nacional (momoAPICodex)",
       "pain": "Para quienes quieren escribir código o ejecutar agentes con Codex Desktop / CLI, o también generar imágenes con GPTimage2. No es una suscripción oficial de OpenAI, sino un relé de terceros accesible desde China continental.",
-      "method": "Regístrate en momoai.asia, activa un plan por uso o mensual, crea una clave API en el grupo correspondiente y, con CC Switch, apunta el cliente oficial a la dirección del relé. Actualización del 18 de noviembre de 2026: GPT-6.2 Astra ya está disponible; el ID del modelo es gpt-6.2-astra. Para tareas cotidianas también puedes elegir gpt-6.2-sol en la lista de la consola. Los precios y las cuotas diarias cambian: sigue las reglas en vivo de la consola.",
+      "method": "Regístrate en momoai.asia, activa un plan por uso o mensual, crea una clave API en el grupo correspondiente y, con CC Switch, apunta el cliente oficial a la dirección del relé. Actualización del 22 de diciembre de 2026: GPT-6.3 Astra ya está disponible; el ID del modelo es gpt-6.3-astra. Para tareas cotidianas también puedes elegir otros modelos de la lista de la consola. Los precios y las cuotas diarias cambian: sigue las reglas en vivo de la consola.",
       "steps": [
         "Pon en Base URL la raíz del relé, por ejemplo https://momoai.asia, y no apuntes a https://api.openai.com.",
         "La clave debe salir de un grupo que admita Codex (a menudo un grupo mensual de Codex). Si eliges el grupo equivocado verás “modelo no compatible” o te quedarás sin cuota.",
@@ -193,8 +193,8 @@
     }
   },
   "map": {
-    "title": "🗺️ Mapa de canales (revisado el 2026-11-18)",
-    "intro": "Revisado de nuevo con peticiones HTTP públicas el 18 nov 2026: las 7 direcciones siguientes seguían devolviendo 200 y se pueden abrir. Las salas clásica y nueva son aplicaciones de una sola página; el title del HTML solo muestra ChatGPT / gpt. Usa las capturas del artículo para ver la interfaz real.",
+    "title": "🗺️ Mapa de canales (revisado el 2026-12-22)",
+    "intro": "Revisado de nuevo con peticiones HTTP públicas el 22 nov 2026: las 7 direcciones siguientes seguían devolviendo 200 y se pueden abrir. Las salas clásica y nueva son aplicaciones de una sola página; el title del HTML solo muestra ChatGPT / gpt. Usa las capturas del artículo para ver la interfaz real.",
     "col": {
       "role": "Rol",
       "addr": "Dirección verificada",
@@ -202,7 +202,7 @@
     },
     "old": {
       "role": "Nodos web antiguos",
-      "result": "200. maynorai.top redirige a esta página"
+      "result": "200. El dominio antiguo maynorai.top agotó el tiempo de espera en esta revisión; usa la dirección principal"
     },
     "new": {
       "role": "Nuevo vestíbulo de nodos",
@@ -257,7 +257,7 @@
       "note": "Dominio de reserva para Codex / momoai"
     },
     "maynor": {
-      "result": "200, redirige al vestíbulo antiguo",
+      "result": "Tiempo de espera agotado (502); usa old.trygpt.asia/list/",
       "note": "Dominio anterior del vestíbulo de nodos antiguo"
     },
     "image": {
@@ -300,7 +300,7 @@
     "trymodel": "🪄 Abrir Trymodel"
   },
   "footer": {
-    "copyright": "© 2026 Canales para usar GPT en China. Un directorio de terceros, no un producto oficial de OpenAI. Actualizado el 18 de noviembre de 2026 (Asia/Shanghai). GPT-6.2 Astra ya está disponible.",
+    "copyright": "© 2026 Canales para usar GPT en China. Un directorio de terceros, no un producto oficial de OpenAI. Actualizado el 22 de diciembre de 2026 (Asia/Shanghai). GPT-6.3 Astra ya está disponible.",
     "github": "GitHub",
     "choose": "Cómo elegir",
     "compare": "Comparación"
@@ -319,6 +319,6 @@
   },
   "banner": {
     "tag": "Nuevo",
-    "text": "GPT-6.2 Astra ya está disponible. ID del modelo: gpt-6.2-astra. En la oferta oficial está en ChatGPT Work, Codex y la API; todavía no está en el Chat habitual."
+    "text": "GPT-6.3 Astra ya está disponible. ID del modelo: gpt-6.3-astra. En la oferta oficial está en ChatGPT, Codex y la API, con comprensión nativa de audio/vídeo y modo persistente."
   }
 }

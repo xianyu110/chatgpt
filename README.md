@@ -2,14 +2,14 @@
 
 国内直接打开 [chatgpt.com](https://chatgpt.com/) 并不总是顺利：网络、海外手机号、信用卡和账号风控，都会把「我想用 GPT」卡在第一步。于是市场上出现了几类常见路径——**网页镜像节点**、**给自己官网账号代充**、**Codex / API 中转**，以及 **多模型接口聚合** 和 **Trymodel 多模型网页聊天**。
 
-本文渠道入口先按 2026 年 11 月 14 日（Asia/Shanghai，UTC+8）核实，并在 2026 年 11 月 18 日再次复核，当时主入口仍返回 200；同日把 Trymodel 升为第六条主渠道后，主入口共 7 个地址。把目前仍可打开的几条主要渠道放在一起，方便按场景选，而不是到处搜链接。
+本文渠道入口先按 2026 年 11 月 14 日（Asia/Shanghai，UTC+8）核实，2026 年 11 月 18 日把 Trymodel 升为第六条主渠道（共 7 个主入口），并于 2026 年 12 月 22 日再次用公开 HTTP 复核，7 个主入口仍返回 200。把目前仍可打开的几条主要渠道放在一起，方便按场景选，而不是到处搜链接。
 
-**2026 年 11 月 18 日更新：GPT-6.2 Astra 已可使用。** 官方在 [ChatGPT Work](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)、Codex 和 API 中提供，模型 ID 为 `gpt-6.2-astra`；普通 Chat 暂未加入。它面向更重的编码和专业任务，日常任务也可按控制台列表选用 `gpt-6.2-sol`。国内 Codex / API 请按控制台当天列表填写这些 ID，不要只写旧的 `gpt-6-astra`。
+**2026 年 12 月 22 日更新：GPT-6.3 Astra 已可使用（最新旗舰模型）。** 官方于 2026 年 12 月 11 日发布，在 ChatGPT、Codex 和 API 中提供，模型 ID 为 `gpt-6.3-astra`；新增原生音视频理解与持续模式（Persistent Mode，单任务最长 24 小时），Plus / Pro 等账户使用额度提升至 6.2 的 3 倍。国内 Codex / API 请按控制台当天列表填写该 ID，不要只写旧的 `gpt-6.2-astra` 或 `gpt-6-astra`。详见 [OpenAI 发布公告](https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/)。
 
 ## 目录
 
 - [怎么选：先看场景](#怎么选先看场景)
-- [渠道地图（2026-11-18 复核）](#渠道地图2026-11-18-复核)
+- [渠道地图（2026-12-22 复核）](#渠道地图2026-12-22-复核)
 - [渠道一：momoAI 网页节点（不降智 Plus 节点）](#渠道一momoai-网页节点不降智-plus-节点)
 - [渠道二：momoAI.New 高级节点大厅](#渠道二momoainew-高级节点大厅)
 - [渠道三：ChatGPT Plus / GPT Pro 官网代充](#渠道三chatgpt-plus--gpt-pro-官网代充)
@@ -33,13 +33,13 @@
 
 同一套生态里，**trygpt 侧重网页节点大厅，momoai 侧重 API 与包月控制台**，二者不是两家无关的站。代充站则是另一条线：充的是你自己的官方账号，不经过镜像对话页。Trymodel 也是网页聊天，但侧重在同一个工作台里切换多家模型，而不是按负载点镜像节点卡片。
 
-## 渠道地图（2026-11-18 复核）
+## 渠道地图（2026-12-22 复核）
 
-2026 年 11 月 18 日再次用公开 HTTP 访问复核，以下 7 个地址仍返回 **200**，可以打开（含同日升为主渠道的 Trymodel）：
+2026 年 12 月 22 日再次用公开 HTTP 访问复核，以下 7 个地址仍返回 **200**，可以打开（含已升为主渠道的 Trymodel）：
 
 | # | 角色 | 核实地址 | 结果 |
 | --- | --- | --- | --- |
-| 1 | momoAI 旧版网页节点（不降智 Plus 节点） | https://old.trygpt.asia/list/ | 200。`https://maynorai.top/` 会跳转到该页 |
+| 1 | momoAI 旧版网页节点（不降智 Plus 节点） | https://old.trygpt.asia/list/ | 200。旧域名 `https://maynorai.top/` 当日访问超时（502），请直接用主地址 |
 | 2 | momoAI.New 高级节点大厅 | https://trygpt.asia/list/#/home | 200。根路径 `https://trygpt.asia/` 也会进入 `/list/` |
 | 3 | ChatGPT Plus / GPT Pro 代充 | https://chongzhi.chatgpt-plus.top/ | 200。标题为「GPTPro代充 ChatGPT Plus / GPT Pro 充值、代充、续费服务」 |
 | 4 | Codex 国内站 / momoAPICodex | https://momoai.asia/ | 200。标题为「momoAPICodex - AI API Gateway」；`/home` 同样可打开 |
@@ -52,7 +52,7 @@
 ## 渠道一：momoAI 网页节点（不降智 Plus 节点）
 
 - **入口：** https://old.trygpt.asia/list/
-- **旧域名跳转：** https://maynorai.top/ → 同上
+- **旧域名（当日访问超时，请直接用主地址）：** https://maynorai.top/
 
 这是偏「节点卡片墙」的旧版大厅。顶栏可在「不降智 Plus 节点」、SuperGrok、Gemini、Claude Pro Max、Codex 国内站、永久导航等入口之间切换；左侧是开始使用、在线商店、卡密购买 / 兑换、使用说明和客户端下载。
 
@@ -114,7 +114,7 @@ GPT Plus / Super / Grok 节点同样用卡片展示，可按「全部 / 推荐 /
 
 这条线面向要用 **Codex Desktop / CLI** 写代码、跑 Agent，或同时用 GPTimage2 出图的人。它不是 OpenAI 官方订阅，而是国内可访问的第三方中转：在 momoai.asia 注册，开通按量或包月，创建对应分组的 API Key，再用 CC Switch 把官方客户端指到中转地址。
 
-说明文里归纳的卖点是：无需自备网络翻越方案、无需海外手机号，用更低门槛接上 GPT / Codex 全系模型。**2026 年 11 月 18 日更新：GPT-6.2 Astra 已可使用**，模型 ID 为 `gpt-6.2-astra`；日常任务也可按控制台列表选用 `gpt-6.2-sol`。说明文里仍可能出现旧示例 `gpt-6-astra`、`gpt-6-sol`、`gpt-6-luna`，**请以控制台当天列表为准**，不要只记旧 ID 或旧文里的标价。套餐价格、每日额度会变。
+说明文里归纳的卖点是：无需自备网络翻越方案、无需海外手机号，用更低门槛接上 GPT / Codex 全系模型。**2026 年 12 月 22 日更新：GPT-6.3 Astra 已可使用**，模型 ID 为 `gpt-6.3-astra`；日常任务也可按控制台列表选用其他在售模型。说明文里仍可能出现旧示例 `gpt-6-astra`、`gpt-6-sol`、`gpt-6-luna`，**请以控制台当天列表为准**，不要只记旧 ID 或旧文里的标价。套餐价格、每日额度会变。
 
 ![AI 信息差《Codex国内站》说明页，介绍 momoAPICodex 入口与国内直连配置](https://upload.maynor1024.live/file/1794665534339_04-codex-domestic.png)
 
@@ -201,7 +201,7 @@ const completion = await client.chat.completions.create({
 | --- | --- | --- |
 | https://chongzhi.trygpt.asia/ | 200，与代充主站标题一致 | 代充备用域名 |
 | https://codex.trygpt.asia/ | 200，打开 momoAPICodex | Codex / momoai 备用域名 |
-| https://maynorai.top/ | 200，跳转到 old.trygpt.asia/list/ | 旧版节点厅的旧域名 |
+| https://maynorai.top/ | 当日访问超时（502） | 旧版节点厅的旧域名，请改用 old.trygpt.asia/list/ |
 | https://apipro.maynor1024.live/ 、 https://api.maynor1024.live/ | 200，跳转到 tryallapi.com | API 站历史域名 |
 | https://codex.maynor1024.live/ | 200，品牌升级通知 | 已停用，引导至 momoai.asia |
 | https://gptimage2.asia/zh | 200 | 独立的 GPT Image 站点，新版节点侧栏也会链到 |
@@ -219,6 +219,6 @@ const completion = await client.chat.completions.create({
 
 ## 写在最后
 
-国内用 GPT，现在大致就这几条路：要网页对话，进节点大厅；要在一个页面里切换多家模型，用 Trymodel；要官方身份和完整官网能力，走代充；要写代码，用 Codex 国内站；要在自己的应用里调模型，用 API 聚合。若要用最新的 GPT-6.2 Astra，官方走 ChatGPT Work / Codex / API（模型 ID：`gpt-6.2-astra`），国内中转也请按控制台当天列表填写该 ID。把入口收藏好，比再追一批来路不明的「最新镜像」更重要。
+国内用 GPT，现在大致就这几条路：要网页对话，进节点大厅；要在一个页面里切换多家模型，用 Trymodel；要官方身份和完整官网能力，走代充；要写代码，用 Codex 国内站；要在自己的应用里调模型，用 API 聚合。若要用最新的 GPT-6.3 Astra，官方走 ChatGPT / Codex / API（模型 ID：`gpt-6.3-astra`），国内中转也请按控制台当天列表填写该 ID。把入口收藏好，比再追一批来路不明的「最新镜像」更重要。
 
-本文所有配图已上传至图床，链接见各节；模型信息更新日期为 **2026 年 11 月 18 日（Asia/Shanghai）**，渠道入口在 11 月 14 日核实后于 11 月 18 日复核仍可打开。若某个域名打不开，先试文中列出的备用地址，并以站点当时页面为准。
+本文所有配图已上传至图床，链接见各节；模型信息更新日期为 **2026 年 12 月 22 日（Asia/Shanghai）**，渠道入口在 11 月 14 日核实后于 11 月 18 日、12 月 22 日复核，7 个主入口仍可打开。若某个域名打不开，先试文中列出的备用地址，并以站点当时页面为准。

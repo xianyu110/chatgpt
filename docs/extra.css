@@ -55,7 +55,7 @@ h3.faq-question {
     margin: 0;
 }
 
-/* Highlight the GPT-6.2 Astra availability note under the hero subtitle */
+/* Highlight the GPT-6.3 Astra availability note under the hero subtitle */
 .hero-subtitle {
     margin-bottom: 16px;
 }
@@ -72,7 +72,7 @@ h3.faq-question {
     text-align: left;
 }
 
-/* Full-width GPT-6.2 Astra announcement, sticky with the nav */
+/* Full-width GPT-6.3 Astra announcement, sticky with the nav */
 .site-top {
     position: sticky;
     top: 0;
