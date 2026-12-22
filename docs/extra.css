@@ -130,3 +130,42 @@ h3.faq-question {
         flex: 1 1 16rem;
     }
 }
+
+/* Embedded /blog question-page directory on the homepage */
+.blog-index { padding: 64px 0 20px; }
+.blog-index h2 { margin-bottom: 12px; }
+.blog-index .section-intro a { color: var(--gold-soft); text-decoration: underline; text-underline-offset: 3px; }
+.blog-index-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin: 24px 0 26px;
+}
+.blog-index-group {
+    background: var(--bg-card);
+    border: 1px solid var(--gold-border);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+}
+.blog-index-group h3 {
+    margin: 0 0 10px;
+    font-size: 0.92rem;
+    color: var(--gold-soft);
+}
+.blog-index-group ul {
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.75;
+}
+.blog-index-group li { margin-bottom: 5px; }
+.blog-index-group a {
+    color: var(--text-secondary);
+    font-size: 0.86rem;
+    text-decoration: none;
+}
+.blog-index-group a:hover { color: var(--gold-bright); }
+.blog-index-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 768px) {
+    .blog-index { padding: 44px 0 10px; }
+    .blog-index-groups { grid-template-columns: 1fr; }
+}
